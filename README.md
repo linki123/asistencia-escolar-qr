@@ -1,3 +1,8 @@
+## Integrantes
+- linki123
+- lagunaflwers
+-yadirvalencia04-coder
+
 # Sistema de Asistencia Escolar con QR
 
 Sistema web para el registro de asistencia de estudiantes mediante códigos QR.  
