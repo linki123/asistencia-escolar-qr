@@ -119,3 +119,5 @@ npm run dev
 6- Abre el navegador en:
 
 http://localhost:5173
+
+buena
